@@ -6,9 +6,9 @@ from pyvis.network import Network
 import networkx as nx
 import pickle, os, shutil
 
-from makegraph import GraphResult, PageType
+from build_graph import GraphResult, PageType
 
-def loadInformation() -> GraphResult:
+def loadDependencyGraph() -> GraphResult:
     with open('build/dependencies-graph.pickle', 'rb') as f:
         usesRelationsMap: dict[str, list[str]] = pickle.load(f)
 
@@ -57,7 +57,7 @@ def findNodeLevels(usesRelationsMap: dict[str, list[str]], pageTypes: dict[str, 
     return nodeLevels
 
 def buildPyvisGraph():
-    usesRelationsMap, pageTypes = loadInformation()
+    usesRelationsMap, pageTypes = loadDependencyGraph()
 
     usedByRelationsMap = findUsedByRelations(usesRelationsMap)
 

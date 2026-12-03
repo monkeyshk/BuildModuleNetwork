@@ -1,3 +1,4 @@
 requests
 pyvis
 pygraphviz
+luaparser

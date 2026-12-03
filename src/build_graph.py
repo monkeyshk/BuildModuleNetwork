@@ -3,8 +3,10 @@
 # This script is responsible for building the graph using BFS and determining page types.
 
 from typing import Literal, Optional
+import pickle, json, os
 
-import requestpage, analyzepage, pickle, json, os
+from request_page import makePageContentRequest, requestListOfAllPages
+from lua_analyzer import findImportUsages
 
 PageType = Literal['code'] | Literal['data'] | Literal['test'] | Literal['library'] | Literal['unidentified']
 
@@ -30,7 +32,7 @@ def determinePageType(name: str, currentPageType: Optional[PageType]) -> PageTyp
 
 GraphResult = tuple[dict[str, list[str]], dict[str, PageType]]
 
-def makeGraph() -> GraphResult:
+def buildDependencyGraph() -> GraphResult:
     # Define a list of starting pages for BFS. In this case, we request all module pages from API
     # and filter it using custom rules
     # 
@@ -38,7 +40,7 @@ def makeGraph() -> GraphResult:
     # For example, using just ["Pet"], the BFS will give 88 modules!
     # If there are any pages that are not "dependency-linked" with existing starting pages,
     # append those items to the following list so that they can be BFS-ed
-    startFromPages = requestpage.requestListOfAllPages(828, "Module:")
+    startFromPages = requestListOfAllPages(828, "Module:")
     startFromPages = list(filter(filterPageName, startFromPages))
 
     print(f"Number of starting pages: {len(startFromPages)}")
@@ -64,23 +66,23 @@ def makeGraph() -> GraphResult:
                 pageTypes[name] = "library"
                 continue
 
-            content = requestpage.makePageContentRequest(name)
+            content = makePageContentRequest(name)
             if not content:
                 print("Page not found")
                 dependenciesGraph[name] = []
                 pageTypes[name] = "unidentified"
                 continue
 
-            result = analyzepage.findDependencies(content)
-            dependencies, dataDependencies = result
-            dependencies = list(filter(filterPageName, dependencies))
-            dataDependencies = list(filter(filterPageName, dataDependencies))
+            if name == "Module:Item/ApiData": # don't parse until we fix the problem
+                result = []
+            else:
+                result = findImportUsages(content)
+            dependencies = list(filter(lambda dep: filterPageName(dep.name), result))
 
-            combinedDependencies = dependencies + dataDependencies
-            dependenciesGraph[name] = combinedDependencies
-            queue += combinedDependencies
+            dependenciesGraph[name] = list(map(lambda dep: dep.name, dependencies)) # temp
+            queue += list(map(lambda dep: dep.name, dependencies))
 
-            print(combinedDependencies)
+            print(dependencies)
 
             # Assign page type to current page
             pageTypes[name] = determinePageType(
@@ -89,15 +91,16 @@ def makeGraph() -> GraphResult:
             )
 
             # Assign data page type to all data dependencies
-            for dataPage in dataDependencies:
-                pageTypes[dataPage] = "data"
+            for dependency in dependencies:
+                if dependency.import_type == "data":
+                    pageTypes[dependency.name] = "data"
 
     print(dependenciesGraph)
     print(len(dependenciesGraph))
 
     return dependenciesGraph, pageTypes
 
-def saveGraph(graphResult: GraphResult):
+def saveDependencyGraph(graphResult: GraphResult):
     dependenciesGraph, pageTypes = graphResult
 
     os.makedirs("build", exist_ok=True)
@@ -117,5 +120,5 @@ def saveGraph(graphResult: GraphResult):
         pickle.dump(pageTypes, f)
 
 if __name__ == "__main__":
-    graphResult = makeGraph()
-    saveGraph(graphResult)
+    graphResult = buildDependencyGraph()
+    saveDependencyGraph(graphResult)

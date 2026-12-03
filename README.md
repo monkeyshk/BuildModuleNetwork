@@ -20,15 +20,17 @@ The source files are in the `src` directory. The generated intermediate files ar
 Set up environment. If conda is used, run:
 
 ```
-conda create -n buildmodulenetwork python=3.12 -y
+conda create -n buildmodulenetwork python=3.12 pip -y
 conda activate buildmodulenetwork
-conda install --file requirements.txt -y
+pip install -r requirements.txt
 ```
+
+Note: Using `pip install` because `luaparser` cannot be installed with conda at the moment.
 
 First, generate the module dependency graph information:
 
 ```
-python src/makegraph.py
+python src/build_graph.py
 ```
 
 This updates the intermediate files in the `build` directory.
@@ -36,10 +38,16 @@ This updates the intermediate files in the `build` directory.
 Then, generate the HTML files:
 
 ```
-python src/buildnetwork.py
+python src/visualize_network.py
 ```
 
 This updates the HTML files in the `docs` directory, which can be opened with a web browser.
+
+To run tests:
+
+```
+python -m unittest
+```
 
 ## How It Works
 

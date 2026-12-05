@@ -1,0 +1,4823 @@
+{
+    "Module:AIV": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "bold",
+                "makeImage",
+                "unpackedSplit"
+            ],
+            "Module:Table": [
+                "concat",
+                "from",
+                "push"
+            ]
+        }
+    },
+    "Module:Ability": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color/Data": [
+                "hexColors"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Achievement/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "_delDoubleSpace"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:AlphaStatus": {
+        "type": "code",
+        "imports": {
+            "Module:AlphaStatus/Data": [
+                "max",
+                "online",
+                "status"
+            ]
+        }
+    },
+    "Module:AlphaStatus/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Animate": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "gsplit",
+                "makeLink",
+                "split",
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "from",
+                "insert",
+                "map"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Animate/Item": {
+        "type": "code",
+        "imports": {
+            "Module:Animate": [
+                "__animate"
+            ],
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Item/Variants": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Arguments": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "checkTypeLight"
+            ]
+        }
+    },
+    "Module:Armor/Sets": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Attribute Shard": {
+        "type": "code",
+        "imports": {
+            "Module:Attribute Shard/Data": [],
+            "Module:String": [
+                "_toRoman"
+            ]
+        }
+    },
+    "Module:Attribute Shard/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Attribute Shard/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Attribute/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:AuctionHouse": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:AuctionHouse/Aliases": [],
+            "Module:AuctionHouse/Data": [],
+            "Module:AuctionHouse/Items": [
+                "itemId"
+            ],
+            "Module:Base64": [
+                "encode"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Currency": [
+                "_coins"
+            ],
+            "Module:String": [
+                "error",
+                "lower",
+                "match",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "merge",
+                "xlength"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:AuctionHouse/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:AuctionHouse/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:AuctionHouse/Items": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Bank": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Base64": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Bazaar": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Base64": [
+                "encode"
+            ],
+            "Module:Bazaar/Aliases": [],
+            "Module:Bazaar/Data": [],
+            "Module:Bazaar/Items": [
+                "productId"
+            ],
+            "Module:Bazaar/i18n": [],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_coins"
+            ],
+            "Module:String": [
+                "_ucfirst",
+                "error",
+                "find",
+                "lower",
+                "makeTitle",
+                "match",
+                "sub",
+                "trim",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "merge",
+                "xlength"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Bazaar/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Bazaar/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Bazaar/Items": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Bazaar/i18n": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Bestiary": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:BestiaryTiers": [
+                "bracket"
+            ],
+            "Module:String": [
+                "_formatNum"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:BestiaryTiers": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:BucketPut": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Calculator": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Calculator/Config": [],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Tabber": [
+                "_optionalTabber"
+            ]
+        }
+    },
+    "Module:Calculator/Config": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:CallAssert": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Catacombs Loot": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Currency": [
+                "coins"
+            ],
+            "Module:Item": [
+                "_resourceDisplay"
+            ],
+            "Module:String": [
+                "_toRoman"
+            ],
+            "Module:Table": [
+                "insert",
+                "sort"
+            ]
+        }
+    },
+    "Module:Chance": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Changelog": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "format",
+                "split"
+            ]
+        }
+    },
+    "Module:Checkbox": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Chocolate": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Class": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Class/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:Class": [
+                "isInstance",
+                "test"
+            ]
+        }
+    },
+    "Module:Collection": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Collection/Data": [
+                "collection"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Enchantment/Display": [
+                "_enchantment"
+            ],
+            "Module:Item/Display": [
+                "ItemOptions",
+                "_item"
+            ],
+            "Module:Skill": [
+                "_getSkillName"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_toRoman",
+                "makeLink",
+                "match",
+                "split",
+                "sub",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "map",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Collection/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Collection/Link": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Collection/Data": [
+                "collection"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:String": [
+                "_delDoubleSpace",
+                "_formatNum",
+                "_toArabic",
+                "_toRoman"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Collection/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Armor/Sets": [],
+            "Module:Collection/Data": [
+                "coll",
+                "collection"
+            ],
+            "Module:Collection/UI/Data": [
+                "explosions",
+                "rewardStrings",
+                "tradeAmounts",
+                "tradeCosts"
+            ],
+            "Module:Inventory slot/Datasheet": [
+                "item",
+                "rname"
+            ],
+            "Module:LibU": [
+                "assertTrue",
+                "checkType",
+                "pipeline"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Pet": [
+                "_petRawText"
+            ],
+            "Module:Potion": [
+                "_brewableCount"
+            ],
+            "Module:Potion/Data": [],
+            "Module:Potion/UI": [
+                "_potionUI"
+            ],
+            "Module:Random": [
+                "number"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_formatShortNum",
+                "_repeat",
+                "_toNumber",
+                "_toRoman",
+                "charAt",
+                "format",
+                "gsub",
+                "lower",
+                "split",
+                "sub",
+                "trim",
+                "ucfirst",
+                "unpackedSplit"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "filter",
+                "map",
+                "namedKeys",
+                "push",
+                "some"
+            ],
+            "Module:UI/Core": [
+                "makeGotoClass"
+            ],
+            "Module:UIText": [
+                "getColorCode",
+                "getFormatting",
+                "tooltipBreak"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Collection/UI/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Color": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color/Data": [
+                "colorClasses",
+                "hexColors",
+                "shadowColors"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Color Conversion": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Color contrast/colors": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Color/Conversion": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Color/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Cosmetic": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Rarity": [
+                "_getTier",
+                "link"
+            ],
+            "Module:String": [
+                "_formatNum"
+            ]
+        }
+    },
+    "Module:Countdown": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Crafting": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "mergeArgsSyntax"
+            ],
+            "Module:Crafting/Bucket": [
+                "getRecipes"
+            ],
+            "Module:Crafting/Utils": [
+                "_parseRecipe",
+                "cArgVals",
+                "versionChange"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Item/Variants": [
+                "key"
+            ],
+            "Module:Table": [
+                "Set",
+                "concat",
+                "insert",
+                "merge",
+                "namedKeys"
+            ]
+        }
+    },
+    "Module:Crafting recipe table": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Crafting/Bucket": [
+                "getRecipes",
+                "getUsageData",
+                "writeToBucket"
+            ],
+            "Module:Crafting/UI": [
+                "craftingTable"
+            ],
+            "Module:Recipe tree": [
+                "writeToBucket"
+            ],
+            "Module:String": [
+                "split",
+                "trim"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Crafting/Bucket": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "split",
+                "trim"
+            ]
+        }
+    },
+    "Module:Crafting/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Crafting": [
+                "addSlot",
+                "parseRecipe"
+            ],
+            "Module:Crafting/Bucket": [
+                "writeToBucket"
+            ],
+            "Module:Element": [
+                "_collapsible",
+                "_collapsibleButton"
+            ],
+            "Module:Table": [
+                "merge"
+            ],
+            "Module:UI/Core": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Crafting/Utils": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "match",
+                "matchAll",
+                "split"
+            ],
+            "Module:Table": [
+                "Set",
+                "concat",
+                "length",
+                "push"
+            ]
+        }
+    },
+    "Module:Crop Milestone Table": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Currency": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Currency/Data": [],
+            "Module:String": [
+                "_formatNum",
+                "_formatShortNum",
+                "_toNumber",
+                "trim"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Currency/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Currency/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_coins",
+                "_currency",
+                "_profit",
+                "coins",
+                "currency",
+                "exportedForTesting"
+            ],
+            "Module:ScribuntoUnit": []
+        }
+    },
+    "Module:DPL": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:String": [
+                "split"
+            ],
+            "Module:Table": [
+                "concat",
+                "findIndex",
+                "includes",
+                "push",
+                "slice",
+                "unshift"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:DamageType": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:DamageType/Data": [
+                "damage_type"
+            ],
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:String": [
+                "error"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:DamageType/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Date": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Debug": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:DetailedList": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:DetailedList/Data": [],
+            "Module:Item/Display": [
+                "ItemOptions",
+                "_item"
+            ],
+            "Module:String": [
+                "trim"
+            ],
+            "Module:Table": [
+                "concat",
+                "map",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:DetailedList/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:DetailedList/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:DetailedList": [
+                "_detailedResourceList"
+            ],
+            "Module:ScribuntoUnit": []
+        }
+    },
+    "Module:Discord": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Docbunto": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Docbunto/references": [
+                "items",
+                "types"
+            ],
+            "Module:FrameTools": [
+                "expandTemplateMock"
+            ],
+            "Module:I18n": [
+                "loadMessages"
+            ],
+            "Module:Lexer": [],
+            "Module:Unindent": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Docbunto/i18n": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Docbunto/references": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Documentation": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Documentation/Core": []
+        }
+    },
+    "Module:Documentation/Config": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Documentation/Core": {
+        "type": "code",
+        "imports": {
+            "Module:Class": [],
+            "Module:Documentation/Config": [],
+            "Module:LibU": [
+                "assertTrue",
+                "checkType",
+                "existsWithoutWanted"
+            ],
+            "Module:String": [
+                "fullUrl",
+                "makeImage",
+                "makeLink",
+                "makeTitle",
+                "parseDualArg",
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "merge",
+                "push"
+            ]
+        }
+    },
+    "Module:Documentation/Parameters": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Class": [],
+            "Module:LibU": [
+                "checkArgs"
+            ],
+            "Module:Number": [
+                "inRange"
+            ],
+            "Module:String": [
+                "makeLink",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "filterEntriesByKey",
+                "length",
+                "push"
+            ]
+        }
+    },
+    "Module:Dungeon": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorByClass"
+            ],
+            "Module:Item": [
+                "_resourceDisplay"
+            ],
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_repeat",
+                "format",
+                "makeTitle",
+                "pcall",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "length",
+                "push",
+                "some",
+                "sort",
+                "unshift"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Element": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Enchantment": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Enchantment/Data": [
+                "enchantName"
+            ],
+            "Module:Mctxt": [
+                "_raw"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:String": [
+                "_toNumber",
+                "_toRoman",
+                "wrapHtml"
+            ],
+            "Module:String/Templates": [
+                "blankCell"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "insert",
+                "push"
+            ]
+        }
+    },
+    "Module:Enchantment/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Enchantment/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Enchantment/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Enchantment/Aliases": [],
+            "Module:Enchantment/Data": [
+                "enchant"
+            ],
+            "Module:LibU": [
+                "checkTypeLight"
+            ],
+            "Module:String": [
+                "_toArabic",
+                "_toRoman",
+                "bold",
+                "error",
+                "match"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Enchantment/EnchantmentPageRow": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Enchantment/Data": [
+                "enchantName"
+            ],
+            "Module:Enchantment/Display": [
+                "_enchantment"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:Skill": [
+                "getSkillName"
+            ],
+            "Module:String": [
+                "_error",
+                "_toRoman",
+                "blankCell",
+                "parseTextList",
+                "split"
+            ],
+            "Module:Table": [
+                "concat"
+            ]
+        }
+    },
+    "Module:EnchantmentBazaarStats": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "_toArabic",
+                "_toRoman"
+            ]
+        }
+    },
+    "Module:Enigma Souls": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Table": [
+                "insert",
+                "remove"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
+    "Module:Entrypoint": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Example": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:MultiRequire": [
+                "multiRequire"
+            ]
+        }
+    },
+    "Module:Fairy Souls": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Table": [
+                "insert",
+                "remove",
+                "sort"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
+    "Module:Fallbacklist": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:FileInfo": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:LibU": [
+                "existsWithoutWanted",
+                "pageExists"
+            ],
+            "Module:String": [
+                "format",
+                "makeImage",
+                "trim"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:FixedRound": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:ForcePageImage": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Format": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Gemstone": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Gemstone/Data": [
+                "names",
+                "slots",
+                "tiers"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ]
+        }
+    },
+    "Module:Gemstone/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Global signature": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Hatnote": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Hatnote/i18n": [],
+            "Module:Yesno": [],
+            "libraryUtil": [
+                "checkType",
+                "checkTypeForNamedArg"
+            ]
+        }
+    },
+    "Module:Hatnote/i18n": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Heart of the Forest": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:LibU": [
+                "assertTrue",
+                "checkType"
+            ]
+        }
+    },
+    "Module:Heart of the Mountain": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:HypixelServerTime": [],
+            "Module:Item/Display": [
+                "ItemOptions",
+                "_item"
+            ],
+            "Module:LibU": [
+                "assertTrue",
+                "checkType"
+            ]
+        }
+    },
+    "Module:History": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:History/Aliases": [
+                "long_month",
+                "month_index",
+                "short_month",
+                "update"
+            ],
+            "Module:History/Datasheet": [
+                "changelogs",
+                "versionmap"
+            ],
+            "Module:String": [
+                "format",
+                "makeLink",
+                "pcall",
+                "trim",
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "push"
+            ]
+        }
+    },
+    "Module:History/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:History/Datasheet": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Html": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:String": [
+                "find",
+                "format",
+                "gsub",
+                "parseDualArg"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "merge",
+                "remove",
+                "some"
+            ]
+        }
+    },
+    "Module:HypixelServerTime": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:I18n": {
+        "type": "code",
+        "imports": {
+            "Module:Entrypoint": [],
+            "Module:Fallbacklist": [
+                "contentLang",
+                "lang"
+            ]
+        }
+    },
+    "Module:IP": {
+        "type": "code",
+        "imports": {
+            "bit32": [
+                "replace"
+            ],
+            "libraryUtil": [
+                "checkType",
+                "checkTypeMulti",
+                "makeCheckSelfFunction"
+            ]
+        }
+    },
+    "Module:IPAddress": {
+        "type": "code",
+        "imports": {
+            "Module:IP": [
+                "IPAddress",
+                "Subnet"
+            ]
+        }
+    },
+    "Module:IPAddress old": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Image": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "map",
+                "merge",
+                "remove"
+            ]
+        }
+    },
+    "Module:Infobox": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Class": [],
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:Table": [
+                "format",
+                "includes"
+            ]
+        }
+    },
+    "Module:Infobox/Common": {
+        "type": "code",
+        "imports": {
+            "Module:Infobox/Data": [
+                "MAX_INDEX"
+            ],
+            "Module:String": [
+                "ucfirst"
+            ],
+            "Module:String/Templates": [
+                "no",
+                "unknown",
+                "yes"
+            ],
+            "Module:Table": [
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Common/Basic": {
+        "type": "code",
+        "imports": {
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Data": [
+                "MAX_TAB"
+            ]
+        }
+    },
+    "Module:Infobox/Common/Image": {
+        "type": "code",
+        "imports": {
+            "Module:Animate/Item": [
+                "animate"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "push"
+            ]
+        }
+    },
+    "Module:Infobox/Common/Image/Basic": {
+        "type": "code",
+        "imports": {
+            "Module:Animate": [
+                "animate"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "push"
+            ]
+        }
+    },
+    "Module:Infobox/Common/SlotItem": {
+        "type": "code",
+        "imports": {
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ]
+        }
+    },
+    "Module:Infobox/Common/SlotItem/Basic": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "wrapHtml"
+            ]
+        }
+    },
+    "Module:Infobox/Currency": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Bazaar": [
+                "_getPriceChange",
+                "_getPriceSpread",
+                "_getProductData",
+                "isValidProduct"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:String": [
+                "wrapTag"
+            ]
+        }
+    },
+    "Module:Infobox/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Infobox/Dungeon": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "IconOutput"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ]
+        }
+    },
+    "Module:Infobox/Gadget": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:DPL": [
+                "list"
+            ],
+            "Module:Infobox": [],
+            "Module:String": [
+                "endsWith"
+            ],
+            "Module:Table": [
+                "concat",
+                "filter",
+                "map",
+                "sort"
+            ]
+        }
+    },
+    "Module:Infobox/Generic": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": []
+        }
+    },
+    "Module:Infobox/Item": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Armor/Sets": [
+                "tabPage"
+            ],
+            "Module:AuctionHouse": [
+                "_getItemPrice",
+                "isValidItem"
+            ],
+            "Module:Bazaar": [
+                "_getPriceChange",
+                "_getPriceSpread",
+                "_getProductData",
+                "isValidProduct"
+            ],
+            "Module:Collection/Link": [
+                "_collectionLink",
+                "collectionLink"
+            ],
+            "Module:Currency": [
+                "coins",
+                "currency",
+                "motes"
+            ],
+            "Module:Gemstone": [
+                "gemstoneSlotIconList"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "IconOutput"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image": [
+                "ImageTrait"
+            ],
+            "Module:Infobox/Common/SlotItem": [
+                "SlotItemTrait"
+            ],
+            "Module:Item": [
+                "_itemDisplay",
+                "_sellPrice",
+                "imageList",
+                "resourceList"
+            ],
+            "Module:Item/Display": [
+                "item"
+            ],
+            "Module:List": [
+                "plainlist"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:NPC/Display": [
+                "npcList"
+            ],
+            "Module:Odds": [
+                "odds"
+            ],
+            "Module:Pet/Utils": [
+                "getPet"
+            ],
+            "Module:Potion/Data": [
+                "potionName"
+            ],
+            "Module:Rarity": [
+                "_getTier",
+                "link"
+            ],
+            "Module:Sacks": [
+                "getSacks"
+            ],
+            "Module:Stat": [
+                "_stat"
+            ],
+            "Module:Stat/Order": [],
+            "Module:String": [
+                "_ucfirst",
+                "makeLink",
+                "makeTitle",
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "map",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Minion": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image": [
+                "ImageTrait"
+            ],
+            "Module:Infobox/Common/SlotItem": [
+                "SlotItemTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:String": [
+                "makeTitle",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Mob": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "IconOutput"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mob": [
+                "getDropData"
+            ],
+            "Module:Mob/Display": [
+                "_mob"
+            ],
+            "Module:MobType": [
+                "getListOfMobTypes"
+            ],
+            "Module:Rarity": [
+                "link"
+            ],
+            "Module:Stat": [
+                "_stat"
+            ],
+            "Module:Stat/Order": [],
+            "Module:String": [
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Npc": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "IconOutput"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Infobox/Common/SlotItem/Basic": [
+                "SlotItemTrait"
+            ],
+            "Module:Infobox/Data": [
+                "MAX_TAB"
+            ],
+            "Module:Inventory slot/Core": [
+                "_slot"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mayor": [
+                "createTooltip",
+                "getMayorLink",
+                "isValidMayor"
+            ],
+            "Module:Minimap": [
+                "getMinimapForInfobox"
+            ],
+            "Module:String": [
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Quest": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Shard": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Bazaar": [
+                "_getPriceChange",
+                "_getPriceSpread",
+                "_getProductData",
+                "isValidProduct"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "IconOutput"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait"
+            ],
+            "Module:Infobox/Common/Image": [
+                "ImageTrait"
+            ],
+            "Module:Infobox/Common/SlotItem": [
+                "SlotItemTrait"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Rarity": [
+                "_getTier",
+                "link"
+            ],
+            "Module:String": [
+                "makeTitle",
+                "split",
+                "wrapTag"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Infobox/Skill": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ]
+        }
+    },
+    "Module:Infobox/Stat": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:String": [
+                "makeTitle"
+            ],
+            "Module:Table": [
+                "concat"
+            ]
+        }
+    },
+    "Module:Infobox/Templates": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Infobox/Upgrade": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor",
+                "getStandardListEntries"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ]
+        }
+    },
+    "Module:Infobox/Zone": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Enigma Souls": [
+                "enigmaSoulsAmount"
+            ],
+            "Module:Fairy Souls": [
+                "fairySoulsAmount"
+            ],
+            "Module:Infobox": [],
+            "Module:Infobox/Common": [
+                "ArgAccessor"
+            ],
+            "Module:Infobox/Common/Basic": [
+                "BasicAttributes",
+                "BasicTrait",
+                "MultiTabAttributes"
+            ],
+            "Module:Infobox/Common/Image/Basic": [
+                "ImageTrait"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mob": [
+                "_mobDropsListText"
+            ],
+            "Module:NPC": [
+                "_npcsInLocationList"
+            ],
+            "Module:String": [
+                "wrapHtml",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert"
+            ]
+        }
+    },
+    "Module:Infobox/i18n": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Infobox/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:Infobox": []
+        }
+    },
+    "Module:InterestingStats": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Stat": [
+                "_stat",
+                "isStatAlias"
+            ],
+            "Module:Stat/Aliases": [
+                "stat"
+            ],
+            "Module:String": [
+                "error",
+                "format"
+            ]
+        }
+    },
+    "Module:InterestingStats/StatFacts": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Inventory slot": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Currency": [
+                "_currencyAsInvslot"
+            ],
+            "Module:Inventory slot/Aliases": [
+                "id",
+                "v"
+            ],
+            "Module:Inventory slot/Core": [
+                "_makeItem",
+                "makeBody"
+            ],
+            "Module:Inventory slot/Datasheet": [
+                "alt",
+                "id",
+                "v"
+            ],
+            "Module:Item/Variants": [
+                "id_trim"
+            ],
+            "Module:Random": [
+                "number"
+            ],
+            "Module:String": [
+                "split",
+                "trim",
+                "unicodeConvert"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy"
+            ]
+        }
+    },
+    "Module:Inventory slot/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Inventory slot/Core": {
+        "type": "code",
+        "imports": {
+            "Module:Random": [
+                "number"
+            ],
+            "Module:String": [
+                "_formatShortNum",
+                "anyMatched",
+                "unicodeConvert"
+            ]
+        }
+    },
+    "Module:Inventory slot/Datasheet": {
+        "type": "data",
+        "imports": {
+            "Module:Color/Data": [
+                "MCColors"
+            ],
+            "Module:Inventory slot/Templates": [],
+            "Module:Inventory slot/Tooltips": [],
+            "Module:Inventory slot/Utils": [
+                "_templateReplacements"
+            ],
+            "Module:Table": [
+                "concat",
+                "merge"
+            ]
+        }
+    },
+    "Module:Inventory slot/Templates": {
+        "type": "data",
+        "imports": {
+            "Module:Attribute Shard": [
+                "getAttributeShardsTemplate"
+            ],
+            "Module:Enchantment": [
+                "getEnchantedBooksTemplate"
+            ],
+            "Module:Minion/Templates": [
+                "minions",
+                "skins"
+            ],
+            "Module:Pet/Templates": [
+                "getMysteryTemplate",
+                "getPetsTemplate",
+                "getSkinsTemplate"
+            ],
+            "Module:Potion": [
+                "getPotionsTemplate"
+            ]
+        }
+    },
+    "Module:Inventory slot/Tooltips": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Inventory slot/Utils": {
+        "type": "code",
+        "imports": {
+            "Module:Inventory slot/Templates": [
+                "templatename"
+            ],
+            "Module:Rarity": [
+                "_getRarity",
+                "_getTier"
+            ],
+            "Module:String": [
+                "trim"
+            ],
+            "Module:Table": [
+                "push",
+                "slice"
+            ],
+            "Module:UIText/Data": [
+                "conversions"
+            ]
+        }
+    },
+    "Module:Item": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Armor/Sets": [
+                "trimmedArmorName"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_currency"
+            ],
+            "Module:Enchantment/Display": [
+                "_enchantment"
+            ],
+            "Module:Item/ApiAliases": [
+                "id"
+            ],
+            "Module:Item/ApiData": [
+                "items"
+            ],
+            "Module:Item/Data": [
+                "items"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "makeImage",
+                "makeLink",
+                "makeTitle",
+                "pcall"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "merge"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Item stats": {
+        "type": "code",
+        "imports": {
+            "Module:Ability": [
+                "_ability"
+            ],
+            "Module:Color": [
+                "makeColor"
+            ],
+            "Module:Inventory slot": [
+                "slot",
+                "stringifyFrame"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:Stat": [
+                "_stat",
+                "_statSymbol"
+            ],
+            "Module:Stat/Order": []
+        }
+    },
+    "Module:Item/ApiAliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Item/ApiData": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Item/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Item/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Enchantment/Display": [
+                "_enchantment"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_toNumber",
+                "makeImage",
+                "makeLink",
+                "makeTitle"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Item/Display/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:Item/Display": [
+                "ItemOptions",
+                "_item",
+                "exportedForTesting"
+            ],
+            "Module:ScribuntoUnit": []
+        }
+    },
+    "Module:Item/Variants": {
+        "type": "data",
+        "imports": {
+            "Module:Armor/Sets": [],
+            "Module:Color/Data": [
+                "MCColors"
+            ],
+            "Module:Enchantment": [
+                "expandEnchantedBookAll",
+                "expandEnchantedBookType"
+            ],
+            "Module:LibU": [
+                "assertFalse"
+            ],
+            "Module:Minion/Templates": [
+                "expandMinionAll",
+                "expandMinionType"
+            ],
+            "Module:Pet/Templates": [
+                "expandPetAll",
+                "expandPetType",
+                "expandPetTypeImage",
+                "expandSkinAll"
+            ],
+            "Module:Potion": [
+                "expandPotionAll",
+                "expandPotionType"
+            ],
+            "Module:String": [
+                "trim"
+            ],
+            "Module:Table": [
+                "deepCopy",
+                "eachNamed",
+                "insert",
+                "map",
+                "merge",
+                "push"
+            ]
+        }
+    },
+    "Module:ItemInfo": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Item stats": [
+                "ItemData",
+                "convertItemArguments",
+                "getDataFromDatabase",
+                "saveToDatabase"
+            ]
+        }
+    },
+    "Module:ItemInfo/Templates": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "makeColor"
+            ]
+        }
+    },
+    "Module:IterativeInventorySlot": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "split"
+            ],
+            "Module:Table": [
+                "concat",
+                "length",
+                "push"
+            ]
+        }
+    },
+    "Module:JSON": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "assertFalse",
+                "checkType"
+            ],
+            "Module:Table": [
+                "compressSparseArray",
+                "concat",
+                "insert"
+            ]
+        }
+    },
+    "Module:Kat": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "lower",
+                "match",
+                "parseTextList",
+                "unpackedSplit"
+            ],
+            "Module:Table": [
+                "concat",
+                "each",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:KatCostModule": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Keypress": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Lexer": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:LibU": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:LibraryUtil": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "v"
+            ]
+        }
+    },
+    "Module:Link": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:String": [
+                "error",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:List": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "map"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Loader": {
+        "type": "code",
+        "imports": {
+            "Module:Class": [],
+            "Module:LibU": [
+                "assertFalse",
+                "assertTrue",
+                "checkArgs",
+                "checkType",
+                "forEachArgs",
+                "makeCheckSelfFunction"
+            ],
+            "Module:Table": [
+                "Set",
+                "concat",
+                "deepCopy",
+                "filter",
+                "map",
+                "mapWith",
+                "pop",
+                "push",
+                "slice",
+                "some"
+            ]
+        }
+    },
+    "Module:LuaFunction": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Class": [],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:LibU": [
+                "assertFalse",
+                "assertTrue",
+                "checkType"
+            ],
+            "Module:String": [
+                "bold",
+                "externalUrl",
+                "format",
+                "makeLink",
+                "makeTitle",
+                "pcall",
+                "reverseSymbol",
+                "split",
+                "startsWith",
+                "styleString",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "includes",
+                "mapWith",
+                "merge",
+                "push",
+                "remove",
+                "unpackRaw"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:MCWString": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Mainonly": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:MaintenanceChecker": {
+        "type": "code",
+        "imports": {
+            "Module:Collection/Data": [],
+            "Module:Enchantment/Data": [],
+            "Module:Inventory slot/Datasheet": [],
+            "Module:LibU": [
+                "bind"
+            ],
+            "Module:Loader": [
+                "lazy",
+                "require"
+            ],
+            "Module:Minion/Aliases": [
+                "fuelData"
+            ],
+            "Module:Minion/Data": [],
+            "Module:Pet/Data": [],
+            "Module:Potion/Data": [],
+            "Module:Rarity/Data": [],
+            "Module:Skill/Data": [],
+            "Module:Staff/Members": [],
+            "Module:Stat/Data": [],
+            "Module:String": [
+                "format",
+                "ucfirst"
+            ],
+            "Module:Table": [
+                "concat",
+                "includes",
+                "sortedPairs",
+                "sortedPairsByValue"
+            ]
+        }
+    },
+    "Module:Mayor": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mayor/Data": [
+                "linkedPerkNames",
+                "mayors",
+                "perks"
+            ],
+            "Module:Mayor/Elections/ApiData": [
+                "elections"
+            ],
+            "Module:Mayor/Elections/Data": [
+                "elections"
+            ],
+            "Module:SBTE": [
+                "SkyDate",
+                "helpers"
+            ],
+            "Module:String": [
+                "char",
+                "error",
+                "format",
+                "lower",
+                "makeTitle",
+                "match",
+                "rep",
+                "ucfirst",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "filter",
+                "filterNamed",
+                "insert",
+                "keys",
+                "length",
+                "map",
+                "push",
+                "sort",
+                "sortedPairs",
+                "sortedPairsByValue"
+            ]
+        }
+    },
+    "Module:Mayor/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Mayor/Elections": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Mayor/Elections/ApiData": {
+        "type": "data",
+        "imports": {
+            "Module:Mayor/Data": [
+                "perks"
+            ]
+        }
+    },
+    "Module:Mayor/Elections/Automated": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Mayor/Elections/Data": {
+        "type": "data",
+        "imports": {
+            "Module:Mayor/Data": [
+                "perks"
+            ]
+        }
+    },
+    "Module:Mayor/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Inventory slot/Utils": [
+                "_useTemplate"
+            ],
+            "Module:Mayor": [
+                "_getElectionStats",
+                "mayorTooltip"
+            ],
+            "Module:Mayor/Data": [],
+            "Module:Mayor/Elections": [
+                "elections",
+                "uiSpecialCases"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "gsub"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "map",
+                "merge",
+                "push",
+                "sortedPairsByValue"
+            ]
+        }
+    },
+    "Module:Mbox": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Mbox/data": [
+                "localStyle"
+            ]
+        }
+    },
+    "Module:Mbox/data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Mctxt": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Minimap": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Minimap/Aliases": [
+                "location"
+            ],
+            "Module:Minimap/Data": [
+                "markerAliases",
+                "markerData"
+            ],
+            "Module:Minimap/Datasheet": [
+                "location"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:String": [
+                "find",
+                "split"
+            ],
+            "Module:Table": [
+                "push"
+            ],
+            "Module:Zone/Aliases": [
+                "location"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
+    "Module:Minimap/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Minimap/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Minimap/Datasheet": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Minion": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Bazaar": [
+                "_calcMaterialBuyPrices",
+                "_getProductId",
+                "getPriceTypeFromAlias",
+                "isValidProduct"
+            ],
+            "Module:Collection/Link": [
+                "_collectionLink"
+            ],
+            "Module:Crafting/Bucket": [
+                "writeToBucket"
+            ],
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_coins"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Item": [
+                "_api"
+            ],
+            "Module:LibU": [
+                "formattedError"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Minion/Aliases": [
+                "corruptsoilValid",
+                "crystalValid",
+                "everburningFlameCombatValid",
+                "fuelAliases",
+                "fuelData",
+                "minionPageRowParams"
+            ],
+            "Module:Minion/Data": [
+                "minion",
+                "name"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:Skill": [
+                "_skillXP"
+            ],
+            "Module:String": [
+                "_error",
+                "_formatNum",
+                "_toArabic",
+                "_toRoman",
+                "_ucfirst",
+                "makeTitle",
+                "roundNumber",
+                "trim",
+                "ucfirst",
+                "wrapHtml"
+            ],
+            "Module:String/Templates": [
+                "blankCell"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "find",
+                "findIndex",
+                "insert",
+                "length",
+                "map",
+                "merge",
+                "push",
+                "remove"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Minion/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Minion/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Minion/MinionPageRow": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Minion/Aliases": [
+                "minionPageRowParams"
+            ],
+            "Module:Minion/Data": [
+                "minionName"
+            ],
+            "Module:String": [
+                "_toRoman"
+            ],
+            "Module:String/Templates": [
+                "blankCell"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "length"
+            ]
+        }
+    },
+    "Module:Minion/Modifiers": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:String": [
+                "format",
+                "gmatch",
+                "gsub",
+                "upper"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "insert"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Minion/Templates": {
+        "type": "code",
+        "imports": {
+            "Module:Minion/Data": [
+                "name"
+            ],
+            "Module:String": [
+                "_toRoman"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "each",
+                "keys",
+                "length",
+                "map",
+                "merge",
+                "push"
+            ]
+        }
+    },
+    "Module:Minion/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Crafting/UI": [
+                "craftingGrid"
+            ],
+            "Module:Inventory slot": [],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Minion": [
+                "_getRecipe",
+                "getMaxCraftableMinionTier",
+                "getMaxMinionTier",
+                "getMinion"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:String": [
+                "_toArabic",
+                "_toRoman"
+            ],
+            "Module:Table": [
+                "concat",
+                "map",
+                "some"
+            ],
+            "Module:UI/Core": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:MinionFullProfitTable": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_coins"
+            ],
+            "Module:Minion": [
+                "TIERS",
+                "_getMultiplier",
+                "_minionProfit"
+            ],
+            "Module:Minion/Data": [],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:String": [
+                "makeTitle"
+            ],
+            "Module:String/Templates": [
+                "blankCell"
+            ],
+            "Module:Table": [
+                "concat",
+                "map",
+                "merge",
+                "sort"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Misc": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:String": [
+                "bold",
+                "makeTitle",
+                "rep"
+            ],
+            "Module:Table": [
+                "concat",
+                "map"
+            ]
+        }
+    },
+    "Module:Mob": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "makeColor"
+            ],
+            "Module:Currency": [
+                "coins"
+            ],
+            "Module:Item": [
+                "_itemDisplay",
+                "resourceList"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mainonly": [
+                "_main",
+                "on_main"
+            ],
+            "Module:Mob/Display": [
+                "_mob"
+            ],
+            "Module:MobType": [
+                "_mobType"
+            ],
+            "Module:Odds": [
+                "_odds"
+            ],
+            "Module:Skill": [
+                "_skillXP"
+            ],
+            "Module:String": [
+                "_formatNum"
+            ],
+            "Module:Yesno": [],
+            "Module:Zone": [
+                "zoneList"
+            ]
+        }
+    },
+    "Module:Mob spawns": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Format": [
+                "_makeAbbr"
+            ],
+            "Module:Mob/Display": [
+                "_mob"
+            ]
+        }
+    },
+    "Module:Mob variants": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "makeColor"
+            ],
+            "Module:Stat/Data": [
+                "stat"
+            ],
+            "Module:Stat/Order": [],
+            "Module:String": [
+                "_formatNum"
+            ]
+        }
+    },
+    "Module:Mob/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Mob/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Mob/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:Mob/Aliases": [],
+            "Module:Mob/Data": [],
+            "Module:Sprite": [
+                "SpriteOptions",
+                "_createSprite"
+            ],
+            "Module:Table": [
+                "map"
+            ]
+        }
+    },
+    "Module:MobLevel": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:MobType": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:MobType/Data": [
+                "lowercaseMobType"
+            ]
+        }
+    },
+    "Module:MobType/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:MultiRequire": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "checkArgs",
+                "forEachArgs"
+            ]
+        }
+    },
+    "Module:NPC": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "remove",
+                "sort"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
+    "Module:NPC/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:NPC/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:NPC/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:NPC/Aliases": [],
+            "Module:NPC/Data": [],
+            "Module:Sprite": [
+                "SpriteOptions",
+                "_createSprite"
+            ],
+            "Module:Table": [
+                "map"
+            ]
+        }
+    },
+    "Module:NPCPriceSpread": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [],
+            "Module:Table": [
+                "concat",
+                "push",
+                "slice"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Namespace detect": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Namespace detect/data": [],
+            "Module:TableTools": [
+                "compressSparseArray"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Namespace detect/data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Navbar": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:TableTools": [
+                "compressSparseArray"
+            ]
+        }
+    },
+    "Module:Navbox": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Navigation Bar": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Necromancy": {
+        "type": "code",
+        "imports": {
+            "Module:Color": [
+                "colorText"
+            ]
+        }
+    },
+    "Module:NoteSequence": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_color"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "from",
+                "insert",
+                "merge"
+            ]
+        }
+    },
+    "Module:NoteSequence/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:NoteSequence": [
+                "_noteSequence"
+            ],
+            "Module:ScribuntoUnit": []
+        }
+    },
+    "Module:Notice": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Notice/Data": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Notice/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Nowiki": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Number": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:NumberSpell": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Odds": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Odds/Aliases": [],
+            "Module:Odds/Data": [],
+            "Module:String": [
+                "error",
+                "format",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Odds/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Odds/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Page": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:CallAssert": [],
+            "Module:LibU": [
+                "existsWithoutWanted",
+                "pageExists"
+            ],
+            "Module:Protect": []
+        }
+    },
+    "Module:Page Actions": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Page Actions/Data": [],
+            "Module:String": [
+                "_error",
+                "wrapHtml"
+            ]
+        }
+    },
+    "Module:Page Actions/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:ParserFunctions": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:LibU": [
+                "assertTrue"
+            ],
+            "Module:String": [
+                "error",
+                "gsub",
+                "len",
+                "match",
+                "split",
+                "sub"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Perkpocalypse": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:SBTE": [
+                "SkyDate",
+                "helpers"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Pet": {
+        "type": "code",
+        "imports": {
+            "Module:Ability": [
+                "_ability"
+            ],
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Bazaar": [
+                "_getProductData"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Currency": [
+                "CurrencyOptions",
+                "_coins"
+            ],
+            "Module:Inventory slot/Core": [
+                "_slot"
+            ],
+            "Module:Inventory slot/Utils": [
+                "_useTemplate"
+            ],
+            "Module:LibU": [
+                "bind"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Pet/LevelingData": [
+                "k",
+                "rkey"
+            ],
+            "Module:Pet/Utils": [
+                "_getOrderedStatKeys",
+                "_getStatByTable",
+                "_getVariable",
+                "discloseRarities",
+                "getBaseMax",
+                "getPet",
+                "petItemInfo",
+                "petNameWithRarity",
+                "petTemplateCreator"
+            ],
+            "Module:Rarity": [
+                "_getTier",
+                "_getTierIterable",
+                "_link"
+            ],
+            "Module:Rarity/Aliases": [
+                "rarity"
+            ],
+            "Module:Stat": [
+                "_getstatdata",
+                "_stat"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_toArabic",
+                "error",
+                "format",
+                "makeTitle",
+                "trim",
+                "upper",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "includes",
+                "invert",
+                "map",
+                "push",
+                "sort"
+            ],
+            "Module:UIText/Data": [
+                "conversions"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Pet Item": {
+        "type": "code",
+        "imports": {
+            "Module:Pet Item/Data": [
+                "petItemName"
+            ],
+            "Module:Rarity": [
+                "_getTier"
+            ],
+            "Module:String": [
+                "trim"
+            ],
+            "Module:UIText/Data": [
+                "conversions"
+            ]
+        }
+    },
+    "Module:Pet Item/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Pet/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Pet/LevelingData": {
+        "type": "data",
+        "imports": {
+            "Module:Table": [
+                "merge",
+                "push",
+                "slice"
+            ]
+        }
+    },
+    "Module:Pet/Skins": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Pet/Templates": {
+        "type": "code",
+        "imports": {
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Pet/Data": [
+                "petname"
+            ],
+            "Module:Pet/Skins": [],
+            "Module:Pet/Utils": [
+                "_getStatByTable",
+                "discloseRarities",
+                "getBaseMax",
+                "getPet",
+                "petNameWithRarity",
+                "petTemplateCreator"
+            ],
+            "Module:Rarity": [
+                "_getTier"
+            ],
+            "Module:Rarity/Aliases": [
+                "raritykey"
+            ],
+            "Module:Stat": [
+                "_getstatdata"
+            ],
+            "Module:String": [
+                "lower",
+                "split"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "each",
+                "keys",
+                "map",
+                "merge",
+                "push",
+                "remove"
+            ]
+        }
+    },
+    "Module:Pet/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Ability": [
+                "_ability"
+            ],
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Pet/Data": [
+                "k",
+                "petName"
+            ],
+            "Module:Pet/Utils": [
+                "getBaseMax",
+                "petTemplateCreator"
+            ],
+            "Module:Rarity": [
+                "_orderedTiers"
+            ],
+            "Module:Rarity/Aliases": [],
+            "Module:Rarity/Data": [
+                "rarity"
+            ],
+            "Module:Stat": [
+                "_stat"
+            ],
+            "Module:String": [
+                "format",
+                "lower",
+                "trim",
+                "upper"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "sort",
+                "sortedPairs"
+            ],
+            "Module:UI/Core": [],
+            "Module:UIText": [
+                "getRarityColor"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Pet/Utils": {
+        "type": "code",
+        "imports": {
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Pet Item": [
+                "_transformStatTable",
+                "getDescription",
+                "getName",
+                "heldItemTooltip"
+            ],
+            "Module:Pet/Data": [
+                "pet_"
+            ],
+            "Module:Rarity": [
+                "_getTier"
+            ],
+            "Module:Rarity/Aliases": [],
+            "Module:Stat": [
+                "_getstatdata"
+            ],
+            "Module:String": [
+                "_toRoman",
+                "makeTitle",
+                "split",
+                "trim",
+                "ucfirst"
+            ],
+            "Module:Table": [
+                "concat",
+                "map",
+                "push"
+            ],
+            "Module:UIText/Data": [
+                "conversions"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Potion": {
+        "type": "code",
+        "imports": {
+            "Module:Potion/Aliases": [],
+            "Module:Potion/Data": [
+                "effect",
+                "name",
+                "potionname"
+            ],
+            "Module:String": [
+                "_error",
+                "_toArabic",
+                "_toRoman"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "push"
+            ]
+        }
+    },
+    "Module:Potion/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Potion/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Potion/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:Potion/Aliases": [],
+            "Module:Potion/Data": [
+                "effect"
+            ],
+            "Module:String": [
+                "_toArabic",
+                "_toRoman",
+                "bold",
+                "error",
+                "find",
+                "makeTitle",
+                "match"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Potion/PotionPageRow": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Potion/Aliases": [],
+            "Module:Potion/Data": [
+                "name"
+            ],
+            "Module:Potion/Display": [
+                "_potion"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:String": [
+                "_error",
+                "_toRoman",
+                "blankCell",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ]
+        }
+    },
+    "Module:Potion/UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Inventory slot/Aliases": [
+                "base"
+            ],
+            "Module:Potion": [
+                "_potionRecipe"
+            ],
+            "Module:UI/Core": []
+        }
+    },
+    "Module:Power": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:Stat": [
+                "_getstatdata",
+                "_stat",
+                "statList"
+            ]
+        }
+    },
+    "Module:Power/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:ProcessArgs": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Protect": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Quote": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:I18n": [
+                "loadMessages"
+            ]
+        }
+    },
+    "Module:RNG Meter/Catacombs Requirements": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Random": {
+        "type": "code",
+        "imports": {
+            "Module:Random/Dependencies": [
+                "makeList"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Random/Dependencies": {
+        "type": "code",
+        "imports": {
+            "libraryUtil": [
+                "checkType"
+            ]
+        }
+    },
+    "Module:Random/Modifications/ThatIPEditor": {
+        "type": "code",
+        "imports": {
+            "Module:List": [
+                "makeList"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Rank": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Rank/Aliases": [],
+            "Module:Rank/Data": [],
+            "Module:String": [
+                "_error",
+                "match",
+                "trim",
+                "upper",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "map"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Rank/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Rank/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Rarity": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Mainonly": [
+                "on_main"
+            ],
+            "Module:Rarity/Aliases": [
+                "tierid"
+            ],
+            "Module:Rarity/Data": [
+                "key"
+            ],
+            "Module:Table": [
+                "concat",
+                "sortedPairsByValue",
+                "toCustomArrayNamed"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Rarity/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Rarity/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Recipe table": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Recipe tree": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Item": [
+                "_resourceDisplay"
+            ]
+        }
+    },
+    "Module:Recipe tree/Examples": {
+        "type": "code",
+        "imports": {
+            "Module:Bazaar": [
+                "calcMaterialBuyPrices",
+                "isValidProduct"
+            ],
+            "Module:Item": [
+                "_resourceDisplay"
+            ],
+            "Module:Recipe tree": [
+                "_getIngredientsList",
+                "_getRecipeTree",
+                "getIngredientsList"
+            ]
+        }
+    },
+    "Module:Reforge": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Coins": [
+                "coins"
+            ],
+            "Module:Item": [
+                "itemDisplay"
+            ],
+            "Module:Mctxt": [
+                "_raw"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ],
+            "Module:Reforge/Data": [
+                "reforgeType",
+                "rt"
+            ],
+            "Module:Stat": [
+                "_stat",
+                "_statList"
+            ],
+            "Module:String": [
+                "find",
+                "gmatch",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert"
+            ]
+        }
+    },
+    "Module:Reforge/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Reforge/Display": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Relations": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:String": [
+                "wrapHtml"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Reply to": {
+        "type": "code",
+        "imports": {
+            "Module:String": [
+                "error",
+                "format"
+            ]
+        }
+    },
+    "Module:Report": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:LibU": [
+                "checkType",
+                "pipeline"
+            ],
+            "Module:String": [
+                "error",
+                "trim",
+                "wrapHtml",
+                "wrapLink",
+                "wrapTag"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "length",
+                "map",
+                "push",
+                "unpack"
+            ],
+            "Module:User": [
+                "_trimUser",
+                "genLinks",
+                "isIp"
+            ]
+        }
+    },
+    "Module:RightBox": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mapNamedArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:LibU": [
+                "checkArgs",
+                "checkType",
+                "existsWithoutWanted"
+            ],
+            "Module:String": [
+                "error",
+                "fullUrl",
+                "makeImage",
+                "makeLink",
+                "parseDualArg",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert",
+                "map",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:RomanNumeral": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:SBTC": {
+        "type": "code",
+        "imports": {
+            "Module:SBTE": [
+                "SkyDate",
+                "SkyDateAlpha",
+                "helpers"
+            ]
+        }
+    },
+    "Module:SBTE": {
+        "type": "code",
+        "imports": {
+            "Module:Class": []
+        }
+    },
+    "Module:Sacks": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Item/Display": [
+                "item"
+            ],
+            "Module:Table": [
+                "concat",
+                "insert"
+            ]
+        }
+    },
+    "Module:SafeResponse": {
+        "type": "code",
+        "imports": {
+            "Module:JSON": [
+                "encode"
+            ],
+            "Module:SafeResponse/Data": [
+                "ErrorSignatures",
+                "UnknownErrorSignature"
+            ],
+            "Module:String/Templates": [
+                "nocircle"
+            ]
+        }
+    },
+    "Module:SafeResponse/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:ScribuntoUnit": {
+        "type": "code",
+        "imports": {
+            "Module:ScribuntoUnit/config": [
+                "actualString",
+                "expectedString",
+                "failureCategory",
+                "failureIndicator",
+                "failureSummary",
+                "nameString",
+                "shortResultsFormat",
+                "skippedCategory",
+                "skippedIndicator",
+                "skippedSummary",
+                "successIndicator",
+                "successSummary"
+            ]
+        }
+    },
+    "Module:ScribuntoUnit/config": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:SeaCreature": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:SeaCreature/Datasheet": [],
+            "Module:String": [],
+            "Module:Table": []
+        }
+    },
+    "Module:SeaCreature/Datasheet": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Separated entries": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Shards": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Rarity": [
+                "_link"
+            ]
+        }
+    },
+    "Module:Sidebar": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Navbar": [
+                "_navbar"
+            ]
+        }
+    },
+    "Module:Skill": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:Skill/Aliases": [
+                "skill"
+            ],
+            "Module:Skill/Data": [
+                "skill"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "_toArabic",
+                "_toRoman",
+                "error",
+                "makeImage",
+                "makeLink",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Skill/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Skill/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Sprite": {
+        "type": "code",
+        "imports": {
+            "Module:LibU": [
+                "formattedError"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Sprite/testcases": {
+        "type": "test",
+        "imports": {
+            "Module:ScribuntoUnit": [],
+            "Module:Sprite": [
+                "SpriteOptions",
+                "_createSprite"
+            ]
+        }
+    },
+    "Module:Staff": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Staff/Data": [
+                "rank"
+            ],
+            "Module:Staff/Members": [
+                "name"
+            ],
+            "Module:String": [
+                "format",
+                "split",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "findIndex",
+                "insert",
+                "keys",
+                "length",
+                "merge",
+                "push",
+                "sort",
+                "sortedPairs"
+            ],
+            "Module:User": [
+                "_userLink",
+                "_userRole",
+                "genLinks",
+                "userRole"
+            ],
+            "Module:User/Aliases": [],
+            "Module:User/Data": [
+                "roles"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Staff/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Staff/Members": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Stat": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:SafeResponse": [
+                "call"
+            ],
+            "Module:Stat/Aliases": [
+                "s",
+                "stat"
+            ],
+            "Module:Stat/Data": [
+                "s"
+            ],
+            "Module:Table": [
+                "map"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Stat/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Stat/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Stat/Meta": {
+        "type": "code",
+        "imports": {
+            "Module:MultiRequire": [
+                "loadDataMulti"
+            ],
+            "Module:Stat": [
+                "stat"
+            ]
+        }
+    },
+    "Module:Stat/Order": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:String": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:LibU": [
+                "assertFalse",
+                "assertTrue",
+                "bind",
+                "checkType",
+                "checkTypeLight"
+            ],
+            "Module:String/Lorem": [
+                "i"
+            ],
+            "Module:Table": [
+                "concat",
+                "flat",
+                "insert",
+                "merge",
+                "pack",
+                "push",
+                "remove",
+                "tableUtil"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:String/Lorem": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:String/Templates": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Color": [
+                "colorText"
+            ],
+            "Module:Mctxt": [
+                "_raw"
+            ],
+            "Module:String": [
+                "error",
+                "makeTitle",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:T": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:User error": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:TSLoader": {
+        "type": "code",
+        "imports": {
+            "Module:ProcessArgs": [
+                "merge"
+            ]
+        }
+    },
+    "Module:Tabber": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Table": {
+        "type": "code",
+        "imports": {
+            "Module:Class": [
+                "isInstance"
+            ],
+            "Module:LibU": [
+                "assertFalse",
+                "assertTrue",
+                "checkArgs",
+                "checkTypeLight",
+                "getCodeLocation"
+            ]
+        }
+    },
+    "Module:Tabview": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:JSON": [
+                "encode"
+            ],
+            "Module:String": [
+                "gsubAll",
+                "trim"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "push"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Tag": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "_error"
+            ]
+        }
+    },
+    "Module:Template link general": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:TemplateList": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Time ago": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Date": [
+                "_Date"
+            ],
+            "Module:NumberSpell": [
+                "_main"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:TooltipText": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "find"
+            ]
+        }
+    },
+    "Module:Top": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:UI": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Crafting": [
+                "addSlot"
+            ],
+            "Module:Inventory slot": [
+                "parseFrameText"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Mctxt": [
+                "raw"
+            ],
+            "Module:Random": [
+                "number"
+            ],
+            "Module:String": [
+                "_formatNum",
+                "matchAll",
+                "split",
+                "trim",
+                "unpackedSplit"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "map",
+                "mapNamed",
+                "merge",
+                "push",
+                "xlength"
+            ],
+            "Module:UI/Core": [],
+            "Module:Yesno": []
+        }
+    },
+    "Module:UI/Core": {
+        "type": "code",
+        "imports": {
+            "Module:Class": [],
+            "Module:Inventory slot": [
+                "slot"
+            ],
+            "Module:LibU": [
+                "assertTrue",
+                "checkType"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:UIText": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Enchantment/Aliases": [],
+            "Module:Enchantment/Data": [
+                "enchant"
+            ],
+            "Module:Gemstone/Data": [
+                "slots"
+            ],
+            "Module:LibU": [
+                "assertFalse",
+                "checkTypeLight"
+            ],
+            "Module:Loader": [
+                "lazy"
+            ],
+            "Module:Potion/Aliases": [],
+            "Module:Potion/Data": [
+                "k",
+                "potion"
+            ],
+            "Module:Rarity": [
+                "_getTier"
+            ],
+            "Module:Rarity/Aliases": [],
+            "Module:Rarity/Data": [
+                "rarity"
+            ],
+            "Module:Stat": [
+                "_getstatdata",
+                "isStatAlias"
+            ],
+            "Module:String": [
+                "_toNumber",
+                "_toRoman",
+                "gmatch",
+                "gsub",
+                "lower",
+                "pcall",
+                "trim",
+                "unicodeConvert"
+            ],
+            "Module:Table": [
+                "concat",
+                "deepCopy",
+                "push"
+            ],
+            "Module:UIText/Data": [
+                "conversions",
+                "custom"
+            ],
+            "Module:Zone": [
+                "_getZoneData"
+            ]
+        }
+    },
+    "Module:UIText/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Unindent": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Unsigned": {
+        "type": "code",
+        "imports": {
+            "Module:IPAddress old": [
+                "isIP"
+            ],
+            "Module:ProcessArgs": [
+                "norm"
+            ]
+        }
+    },
+    "Module:User": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:LibU": [
+                "checkType"
+            ],
+            "Module:String": [
+                "externalUrl",
+                "format",
+                "fullUrl",
+                "gsubMulti",
+                "makeLink",
+                "split",
+                "trim",
+                "wrapHtml",
+                "wrapLink"
+            ],
+            "Module:Table": [
+                "concat",
+                "map",
+                "unpackRaw"
+            ],
+            "Module:User/Aliases": [],
+            "Module:User/Data": [
+                "roles"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:User error": {
+        "type": "code",
+        "imports": {
+            "libraryUtil": [
+                "checkType"
+            ]
+        }
+    },
+    "Module:User/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:User/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Userbox": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "trim",
+                "wrapHtml"
+            ],
+            "Module:Table": [
+                "concat"
+            ],
+            "Module:Userbox/Skins": [
+                "modern"
+            ]
+        }
+    },
+    "Module:Userbox/Skins": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:VideoGallery": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Weapon": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ]
+        }
+    },
+    "Module:Weapon/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Weight": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Rarity": [
+                "_getTier"
+            ],
+            "Module:String": [
+                "_toArabic"
+            ],
+            "Module:Weight/Data": [
+                "mythologicalCreatures",
+                "seaCreatures"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Weight/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Wikitable": {
+        "type": "code",
+        "imports": {
+            "Module:WP:Wikitable": []
+        }
+    },
+    "Module:Yesno": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:Yesno/template": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:String": [
+                "_error"
+            ],
+            "Module:Yesno": []
+        }
+    },
+    "Module:Zone": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs",
+                "mergeArgsSyntax"
+            ],
+            "Module:Color": [
+                "_colorTemplates"
+            ],
+            "Module:List": [
+                "_createCompactList"
+            ],
+            "Module:String": [
+                "makeLink",
+                "trim"
+            ],
+            "Module:Table": [
+                "map"
+            ],
+            "Module:Zone/Aliases": [
+                "zone"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
+    "Module:Zone/Aliases": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:Zone/Data": {
+        "type": "data",
+        "imports": {}
+    },
+    "Module:FrameTools": {
+        "type": "unidentified",
+        "imports": {}
+    },
+    "libraryUtil": {
+        "type": "library",
+        "imports": {}
+    },
+    "bit32": {
+        "type": "library",
+        "imports": {}
+    },
+    "Module:TableTools": {
+        "type": "unidentified",
+        "imports": {}
+    },
+    "Module:Coins": {
+        "type": "code",
+        "imports": {}
+    },
+    "Module:WP:Wikitable": {
+        "type": "unidentified",
+        "imports": {}
+    }
+}

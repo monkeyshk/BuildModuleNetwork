@@ -4,17 +4,23 @@
 
 from pyvis.network import Network
 import networkx as nx
-import pickle, os, shutil
+import json, os, shutil
 
-from build_graph import GraphResult, PageType
+from build_dependencies import Module, ModuleDependencies, PageType
 
-def loadDependencyGraph() -> GraphResult:
-    with open('build/dependencies-graph.pickle', 'rb') as f:
-        usesRelationsMap: dict[str, list[str]] = pickle.load(f)
+def loadModuleDependencies() -> tuple[dict[str, list[str]], dict[str, PageType]]:
+    with open('build/module-dependencies.json', 'r') as f:
+        data = json.load(f)
+        moduleDependencies: ModuleDependencies = { key: Module(**module) for key, module in data.items() }
 
-    with open('build/pagetypes.pickle', 'rb') as f:
-        pageTypes: dict[str, PageType] = pickle.load(f)
-
+    usesRelationsMap = {
+        name: list(module.imports.keys())
+        for name, module in moduleDependencies.items()
+    }
+    pageTypes: dict[str, PageType] = {
+        name: module.type
+        for name, module in moduleDependencies.items()
+    }
     return usesRelationsMap, pageTypes
 
 def findUsedByRelations(usesRelationsMap: dict[str, list[str]]) -> dict[str, list[str]]:
@@ -56,8 +62,27 @@ def findNodeLevels(usesRelationsMap: dict[str, list[str]], pageTypes: dict[str, 
 
     return nodeLevels
 
+def pageTypeInfo(pagetype: PageType) -> tuple[int, str]:
+    group = (
+            1 if pagetype == "code" else
+            2 if pagetype == "data" else
+            3 if pagetype == "test" else
+            4 if pagetype == "library" else
+            5 if pagetype == "unidentified" else
+            -1
+            )
+    typename = (
+            "Code" if pagetype == "code" else
+            "Data" if pagetype == "data" else
+            "Test" if pagetype == "test" else
+            "Library" if pagetype == "library" else
+            "Unidentified" if pagetype == "unidentified" else
+            ""
+            )
+    return group, typename
+
 def buildPyvisGraph():
-    usesRelationsMap, pageTypes = loadDependencyGraph()
+    usesRelationsMap, pageTypes = loadModuleDependencies()
 
     usedByRelationsMap = findUsedByRelations(usesRelationsMap)
 
@@ -70,24 +95,9 @@ def buildPyvisGraph():
     # Add nodes
 
     for node in usesRelationsMap.keys():
-        group = (
-                1 if pageTypes[node] == "code" else
-                2 if pageTypes[node] == "data" else
-                3 if pageTypes[node] == "test" else
-                4 if pageTypes[node] == "library" else
-                5 if pageTypes[node] == "unidentified" else
-                -1
-                )
-        typeName = (
-                "Code" if pageTypes[node] == "code" else
-                "Data" if pageTypes[node] == "data" else
-                "Test" if pageTypes[node] == "test" else
-                "Library" if pageTypes[node] == "library" else
-                "Unidentified" if pageTypes[node] == "unidentified" else
-                ""
-                )
-        tooltip = f"{node}"
-        tooltip += "\nType: " + typeName
+        group, typename = pageTypeInfo(pageTypes[node])
+        tooltip = node
+        tooltip += "\nType: " + typename
         tooltip += f"\nUses (Outdegree): {str(len(usesRelationsMap[node]))}"
         tooltip += f"\nUsed By (Indegree): {str(len(usedByRelationsMap[node]))}"
         tooltip += f"\nLevel: {nodeLevels[node]}"

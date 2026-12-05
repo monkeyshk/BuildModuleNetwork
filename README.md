@@ -27,10 +27,10 @@ pip install -r requirements.txt
 
 Note: Using `pip install` because `luaparser` cannot be installed with conda at the moment.
 
-First, generate the module dependency graph information:
+First, generate the module dependency information:
 
 ```
-python src/build_graph.py
+python src/build_dependencies.py
 ```
 
 This updates the intermediate files in the `build` directory.

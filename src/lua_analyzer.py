@@ -140,6 +140,31 @@ def findImportUsages(source: str) -> list[Import]:
                                 module_name = resolveImportName(arg.raw)
                                 bindings[var.id] = module_name
 
+            # Detect immediate access
+
+            if isinstance(node, astnodes.Index):
+                # Pattern: require(a).b
+                # AST shape: Index(
+                #   idx=Name(b),
+                #   value=Call(func=Name(require), args=[String(a)])
+                # )
+
+                if isinstance(node.idx, astnodes.Name) and isinstance(node.value, astnodes.Call):
+                    is_require = chainedNameEqual(node.value.func, ["require"])
+                    is_loaddata = chainedNameEqual(node.value.func, ["mw", "loadData"])
+                    if is_require or is_loaddata:
+                        if len(node.value.args) > 0 and isinstance(node.value.args[0], astnodes.String):
+                            module_name = resolveImportName(node.value.args[0].raw)
+                            if module_name not in imports:
+                                imports[module_name] = Import(
+                                        name=module_name,
+                                        import_type="data" if is_loaddata else "code",
+                                        members=[]
+                                        )
+                            imports[module_name].members.append(node.idx.id)
+
+
+
             # Detect member access
 
             if isinstance(node, astnodes.Index):

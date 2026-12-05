@@ -34,6 +34,13 @@ foo.c() bar.b() foo.a()
         result = findImportUsages(source)
         self.assertListEqual(result, foobar_code_abc)
 
+    def test_require_immediate_access(self):
+        source = """local c, b, a =
+    require('module:foo').c, require('module:bar').b, require('module:foo').a
+"""
+        result = findImportUsages(source)
+        self.assertListEqual(result, foobar_code_abc)
+
     def test_loaddata(self):
         source = "mw.loadData('module:foo') mw.loadData('module:bar')"
         result = findImportUsages(source)
@@ -47,6 +54,12 @@ foo.c() bar.b() foo.a()
         result = findImportUsages(source)
         self.assertListEqual(result, foobar_data_abc)
 
+    def test_loaddata_immediate_access(self):
+        source = """local c, b, a =
+    mw.loadData('module:foo').c, mw.loadData('module:bar').b, mw.loadData('module:foo').a
+"""
+        result = findImportUsages(source)
+        self.assertListEqual(result, foobar_data_abc)
 
     def test_loader_require(self):
         source = "loader.require(\"foo\", 'bar')"

@@ -23,18 +23,6 @@ def loadModuleDependencies() -> tuple[dict[str, list[str]], dict[str, PageType]]
     }
     return usesRelationsMap, pageTypes
 
-def findUsedByRelations(usesRelationsMap: dict[str, list[str]]) -> dict[str, list[str]]:
-    usedByRelationsMap: dict[str, list[str]] = {}
-
-    for node, dependencies in usesRelationsMap.items():
-        usedByRelationsMap[node] = []
-
-    for node, dependencies in usesRelationsMap.items():
-        for dep in dependencies:
-            usedByRelationsMap[dep].append(node)
-
-    return usedByRelationsMap
-
 def findNodeLevels(usesRelationsMap: dict[str, list[str]], pageTypes: dict[str, PageType]) -> dict[str, int]:
     nodeLevels: dict[str, int] = {}
 
@@ -84,8 +72,6 @@ def pageTypeInfo(pagetype: PageType) -> tuple[int, str]:
 def buildPyvisGraph():
     usesRelationsMap, pageTypes = loadModuleDependencies()
 
-    usedByRelationsMap = findUsedByRelations(usesRelationsMap)
-
     nodeLevels: dict[str, int] = findNodeLevels(usesRelationsMap, pageTypes)
 
     # Build the graph
@@ -98,12 +84,9 @@ def buildPyvisGraph():
         group, typename = pageTypeInfo(pageTypes[node])
         tooltip = node
         tooltip += "\nType: " + typename
-        tooltip += f"\nUses (Outdegree): {str(len(usesRelationsMap[node]))}"
-        tooltip += f"\nUsed By (Indegree): {str(len(usedByRelationsMap[node]))}"
         tooltip += f"\nLevel: {nodeLevels[node]}"
         dag.add_node(node,
                      label=node.replace("Module:", ""),
-                     value=len(usedByRelationsMap[node]),
                      title=tooltip,
                      group=group,
                      level=nodeLevels[node],
@@ -114,6 +97,18 @@ def buildPyvisGraph():
     for node in usesRelationsMap.keys():
         for dep in usesRelationsMap[node]:
             dag.add_edge(node, dep)
+
+    # Add to tooltip and resize based on outdegree and indegree
+
+    indegree = dag.in_degree()
+    outdegree = dag.out_degree()
+    for node, attrs in dag.nodes(data=True):
+        attrs["title"] += f"\nUses (Outdegree): {outdegree[node]}"
+        attrs["title"] += f"\nUsed By (Indegree): {indegree[node]}"
+        attrs["value"] = indegree[node]
+
+    print("Final size:")
+    print(f"{dag.number_of_nodes()} nodes, {dag.number_of_edges()} edges")
 
     return dag
 

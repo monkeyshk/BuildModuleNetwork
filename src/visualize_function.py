@@ -114,6 +114,14 @@ def buildPyvisGraph():
             attrs["title"] += f"\nWeighted Fan-in (Sum of Indegrees of {numIndegreeSources} Functions): {indegreeSum}"
             attrs["value"] = indegreeSum
 
+    # Copy to second graph and add edges from functions to their originating modules
+
+    dag2 = dag.copy()
+    for _, functions in moduleFunctions.items():
+        for module, function in functions:
+            identifier = f"{module}.{function}"
+            dag2.add_edge(identifier, module, weight=0.1)
+
     # Delete unconnected (module) nodes
 
     unconnectedNodes = []
@@ -122,14 +130,21 @@ def buildPyvisGraph():
             unconnectedNodes.append(node)
     for node in unconnectedNodes:
         dag.remove_node(node)
+    print(f"Removed {len(unconnectedNodes)} unconnected nodes from dag")
 
-    # Copy to second graph and add edges from functions to their originating modules
+    indegree2 = dag2.in_degree()
+    outdegree2 = dag2.out_degree()
+    unconnectedNodes2 = []
+    for node in dag2:
+        if indegree2[node] == 0 and outdegree2[node] == 0:
+            unconnectedNodes2.append(node)
+    for node in unconnectedNodes2:
+        dag2.remove_node(node)
+    print(f"Removed {len(unconnectedNodes2)} unconnected nodes from dag2")
 
-    dag2 = dag.copy()
-    for _, functions in moduleFunctions.items():
-        for module, function in functions:
-            identifier = f"{module}.{function}"
-            dag2.add_edge(identifier, module, weight=0.1)
+    print("Final size:")
+    print(f"dag: {dag.number_of_nodes()} nodes, {dag.number_of_edges()} edges")
+    print(f"dag2: {dag2.number_of_nodes()} nodes, {dag2.number_of_edges()} edges")
 
     return dag, dag2
 
@@ -146,7 +161,7 @@ def saveFunctionNetwork(dag: nx.DiGraph, name: str):
         height="750px", width="100%", bgcolor="#222222", font_color="white",
         directed=True, neighborhood_highlight=True, select_menu=True, filter_menu=True,
     )
-    net.barnes_hut(gravity=-5000, central_gravity=7, spring_length=200, spring_strength=0.05, damping=0.30)
+    net.barnes_hut(gravity=-5000, central_gravity=7, spring_length=200, spring_strength=0.05, damping=0.35)
 
     net.from_nx(dag)
     net.show_buttons()

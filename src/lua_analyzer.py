@@ -140,9 +140,9 @@ def findImportUsages(source: str) -> list[Import]:
                                 module_name = resolveImportName(arg.raw)
                                 bindings[var.id] = module_name
 
-            # Detect immediate access
+            # Detect member access (dot)
 
-            if isinstance(node, astnodes.Index):
+            if isinstance(node, astnodes.Index) and node.notation == astnodes.IndexNotation.DOT:
                 # Pattern: require(a).b
                 # AST shape: Index(
                 #   idx=Name(b),
@@ -163,11 +163,6 @@ def findImportUsages(source: str) -> list[Import]:
                                         )
                             imports[module_name].members.append(node.idx.id)
 
-
-
-            # Detect member access
-
-            if isinstance(node, astnodes.Index):
                 # Pattern: moduleName.member
                 # AST shape of a.b.c: Index(idx=Name(c), value=Index(idx=Name(b), value=Name(a)))
 
@@ -176,6 +171,35 @@ def findImportUsages(source: str) -> list[Import]:
                             module_name = bindings[node.value.id]
                             module_member = node.idx.id
                             imports[module_name].members.append(module_member)
+
+            # Detect member access (square bracket)
+
+            if isinstance(node, astnodes.Index) and node.notation == astnodes.IndexNotation.SQUARE:
+                # Pattern: require(a)[...]
+                # AST shape: Index(
+                #   idx=...,
+                #   value=Call(func=Name(require), args=[String(a)])
+                # )
+
+                if isinstance(node.value, astnodes.Call):
+                    is_require = chainedNameEqual(node.value.func, ["require"])
+                    is_loaddata = chainedNameEqual(node.value.func, ["mw", "loadData"])
+                    if is_require or is_loaddata:
+                        if len(node.value.args) > 0 and isinstance(node.value.args[0], astnodes.String):
+                            module_name = resolveImportName(node.value.args[0].raw)
+                            if module_name not in imports:
+                                imports[module_name] = Import(
+                                        name=module_name,
+                                        import_type="data" if is_loaddata else "code",
+                                        members=[]
+                                        )
+                            imports[module_name].members.append("[]")
+
+                # Pattern: moduleName[...]
+
+                if isinstance(node.value, astnodes.Name) and node.value.id in bindings:
+                            module_name = bindings[node.value.id]
+                            imports[module_name].members.append("[]")
 
         except:
             print("Failed on node:", node)

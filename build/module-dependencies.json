@@ -134,10 +134,12 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:AuctionHouse/Aliases": [],
+            "Module:AuctionHouse/Aliases": [
+                "[]"
+            ],
             "Module:AuctionHouse/Data": [],
             "Module:AuctionHouse/Items": [
-                "itemId"
+                "[]"
             ],
             "Module:Base64": [
                 "encode"
@@ -195,12 +197,16 @@
             "Module:Base64": [
                 "encode"
             ],
-            "Module:Bazaar/Aliases": [],
+            "Module:Bazaar/Aliases": [
+                "[]"
+            ],
             "Module:Bazaar/Data": [],
             "Module:Bazaar/Items": [
-                "productId"
+                "[]"
             ],
-            "Module:Bazaar/i18n": [],
+            "Module:Bazaar/i18n": [
+                "[]"
+            ],
             "Module:Color": [
                 "_colorTemplates"
             ],
@@ -251,7 +257,7 @@
                 "getArgs"
             ],
             "Module:BestiaryTiers": [
-                "bracket"
+                "[]"
             ],
             "Module:String": [
                 "_formatNum"
@@ -273,7 +279,9 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:Calculator/Config": [],
+            "Module:Calculator/Config": [
+                "[]"
+            ],
             "Module:Color": [
                 "_colorTemplates"
             ],
@@ -367,7 +375,7 @@
                 "getArgs"
             ],
             "Module:Collection/Data": [
-                "collection"
+                "[]"
             ],
             "Module:Color": [
                 "_colorTemplates"
@@ -411,7 +419,7 @@
                 "getArgs"
             ],
             "Module:Collection/Data": [
-                "collection"
+                "[]"
             ],
             "Module:Color": [
                 "_colorTemplates"
@@ -432,10 +440,11 @@
                 "getArgs",
                 "mergeArgsSyntax"
             ],
-            "Module:Armor/Sets": [],
+            "Module:Armor/Sets": [
+                "[]"
+            ],
             "Module:Collection/Data": [
-                "coll",
-                "collection"
+                "[]"
             ],
             "Module:Collection/UI/Data": [
                 "explosions",
@@ -444,8 +453,7 @@
                 "tradeCosts"
             ],
             "Module:Inventory slot/Datasheet": [
-                "item",
-                "rname"
+                "[]"
             ],
             "Module:LibU": [
                 "assertTrue",
@@ -461,7 +469,9 @@
             "Module:Potion": [
                 "_brewableCount"
             ],
-            "Module:Potion/Data": [],
+            "Module:Potion/Data": [
+                "[]"
+            ],
             "Module:Potion/UI": [
                 "_potionUI"
             ],
@@ -588,7 +598,7 @@
                 "slot"
             ],
             "Module:Item/Variants": [
-                "key"
+                "[]"
             ],
             "Module:Table": [
                 "Set",
@@ -749,7 +759,7 @@
                 "colorText"
             ],
             "Module:DamageType/Data": [
-                "damage_type"
+                "[]"
             ],
             "Module:LibU": [
                 "checkType"
@@ -778,7 +788,9 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:DetailedList/Data": [],
+            "Module:DetailedList/Data": [
+                "[]"
+            ],
             "Module:Item/Display": [
                 "ItemOptions",
                 "_item"
@@ -962,7 +974,7 @@
                 "getArgs"
             ],
             "Module:Enchantment/Data": [
-                "enchantName"
+                "[]"
             ],
             "Module:Mctxt": [
                 "_raw"
@@ -1003,9 +1015,11 @@
             "Module:Color": [
                 "_colorTemplates"
             ],
-            "Module:Enchantment/Aliases": [],
+            "Module:Enchantment/Aliases": [
+                "[]"
+            ],
             "Module:Enchantment/Data": [
-                "enchant"
+                "[]"
             ],
             "Module:LibU": [
                 "checkTypeLight"
@@ -1030,7 +1044,7 @@
                 "getArgs"
             ],
             "Module:Enchantment/Data": [
-                "enchantName"
+                "[]"
             ],
             "Module:Enchantment/Display": [
                 "_enchantment"
@@ -1075,7 +1089,9 @@
                 "insert",
                 "remove"
             ],
-            "Module:Zone/Data": []
+            "Module:Zone/Data": [
+                "[]"
+            ]
         }
     },
     "Module:Entrypoint": {
@@ -1104,7 +1120,9 @@
                 "remove",
                 "sort"
             ],
-            "Module:Zone/Data": []
+            "Module:Zone/Data": [
+                "[]"
+            ]
         }
     },
     "Module:Fallbacklist": {
@@ -1181,7 +1199,9 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:Hatnote/i18n": [],
+            "Module:Hatnote/i18n": [
+                "[]"
+            ],
             "Module:Yesno": [],
             "libraryUtil": [
                 "checkType",
@@ -1290,8 +1310,7 @@
         "imports": {
             "Module:Entrypoint": [],
             "Module:Fallbacklist": [
-                "contentLang",
-                "lang"
+                "[]"
             ]
         }
     },
@@ -1525,7 +1544,7 @@
                 "getArgs"
             ],
             "Module:Armor/Sets": [
-                "tabPage"
+                "[]"
             ],
             "Module:AuctionHouse": [
                 "_getItemPrice",
@@ -1590,7 +1609,7 @@
                 "getPet"
             ],
             "Module:Potion/Data": [
-                "potionName"
+                "[]"
             ],
             "Module:Rarity": [
                 "_getTier",
@@ -1974,7 +1993,7 @@
                 "isStatAlias"
             ],
             "Module:Stat/Aliases": [
-                "stat"
+                "[]"
             ],
             "Module:String": [
                 "error",
@@ -1996,20 +2015,17 @@
                 "_currencyAsInvslot"
             ],
             "Module:Inventory slot/Aliases": [
-                "id",
-                "v"
+                "[]"
             ],
             "Module:Inventory slot/Core": [
                 "_makeItem",
                 "makeBody"
             ],
             "Module:Inventory slot/Datasheet": [
-                "alt",
-                "id",
-                "v"
+                "[]"
             ],
             "Module:Item/Variants": [
-                "id_trim"
+                "[]"
             ],
             "Module:Random": [
                 "number"
@@ -2090,7 +2106,7 @@
         "type": "code",
         "imports": {
             "Module:Inventory slot/Templates": [
-                "templatename"
+                "[]"
             ],
             "Module:Rarity": [
                 "_getRarity",
@@ -2116,7 +2132,7 @@
                 "mergeArgsSyntax"
             ],
             "Module:Armor/Sets": [
-                "trimmedArmorName"
+                "[]"
             ],
             "Module:Color": [
                 "_colorTemplates"
@@ -2129,7 +2145,7 @@
                 "_enchantment"
             ],
             "Module:Item/ApiAliases": [
-                "id"
+                "[]"
             ],
             "Module:Item/ApiData": [
                 "items"
@@ -2378,7 +2394,7 @@
         "type": "code",
         "imports": {
             "Module:LibU": [
-                "v"
+                "[]"
             ]
         }
     },
@@ -2660,6 +2676,18 @@
             ]
         }
     },
+    "Module:Merchant": {
+        "type": "code",
+        "imports": {
+            "Module:Arguments": [
+                "getArgs"
+            ],
+            "Module:Currency/Data": [
+                "[]"
+            ],
+            "Module:Zone/Data": []
+        }
+    },
     "Module:Minimap": {
         "type": "code",
         "imports": {
@@ -2667,14 +2695,14 @@
                 "getArgs"
             ],
             "Module:Minimap/Aliases": [
-                "location"
+                "[]"
             ],
             "Module:Minimap/Data": [
                 "markerAliases",
                 "markerData"
             ],
             "Module:Minimap/Datasheet": [
-                "location"
+                "[]"
             ],
             "Module:SafeResponse": [
                 "call"
@@ -2687,9 +2715,11 @@
                 "push"
             ],
             "Module:Zone/Aliases": [
-                "location"
+                "[]"
             ],
-            "Module:Zone/Data": []
+            "Module:Zone/Data": [
+                "[]"
+            ]
         }
     },
     "Module:Minimap/Aliases": {
@@ -2747,8 +2777,7 @@
                 "minionPageRowParams"
             ],
             "Module:Minion/Data": [
-                "minion",
-                "name"
+                "[]"
             ],
             "Module:SafeResponse": [
                 "call"
@@ -2804,7 +2833,7 @@
                 "minionPageRowParams"
             ],
             "Module:Minion/Data": [
-                "minionName"
+                "[]"
             ],
             "Module:String": [
                 "_toRoman"
@@ -2846,7 +2875,7 @@
         "type": "code",
         "imports": {
             "Module:Minion/Data": [
-                "name"
+                "[]"
             ],
             "Module:String": [
                 "_toRoman"
@@ -3018,7 +3047,7 @@
                 "makeColor"
             ],
             "Module:Stat/Data": [
-                "stat"
+                "[]"
             ],
             "Module:Stat/Order": [],
             "Module:String": [
@@ -3074,7 +3103,7 @@
                 "colorText"
             ],
             "Module:MobType/Data": [
-                "lowercaseMobType"
+                "[]"
             ]
         }
     },
@@ -3103,7 +3132,9 @@
                 "remove",
                 "sort"
             ],
-            "Module:Zone/Data": []
+            "Module:Zone/Data": [
+                "[]"
+            ]
         }
     },
     "Module:NPC/Aliases": {
@@ -3234,7 +3265,9 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:Notice/Data": [],
+            "Module:Notice/Data": [
+                "[]"
+            ],
             "Module:Yesno": []
         }
     },
@@ -3271,8 +3304,12 @@
             "Module:Color": [
                 "colorText"
             ],
-            "Module:Odds/Aliases": [],
-            "Module:Odds/Data": [],
+            "Module:Odds/Aliases": [
+                "[]"
+            ],
+            "Module:Odds/Data": [
+                "[]"
+            ],
             "Module:String": [
                 "error",
                 "format",
@@ -3313,7 +3350,9 @@
                 "getArgs",
                 "mergeArgsSyntax"
             ],
-            "Module:Page Actions/Data": [],
+            "Module:Page Actions/Data": [
+                "[]"
+            ],
             "Module:String": [
                 "_error",
                 "wrapHtml"
@@ -3389,8 +3428,7 @@
                 "lazy"
             ],
             "Module:Pet/LevelingData": [
-                "k",
-                "rkey"
+                "[]"
             ],
             "Module:Pet/Utils": [
                 "_getOrderedStatKeys",
@@ -3409,7 +3447,7 @@
                 "_link"
             ],
             "Module:Rarity/Aliases": [
-                "rarity"
+                "[]"
             ],
             "Module:Stat": [
                 "_getstatdata",
@@ -3443,7 +3481,7 @@
         "type": "code",
         "imports": {
             "Module:Pet Item/Data": [
-                "petItemName"
+                "[]"
             ],
             "Module:Rarity": [
                 "_getTier"
@@ -3485,7 +3523,7 @@
                 "lazy"
             ],
             "Module:Pet/Data": [
-                "petname"
+                "[]"
             ],
             "Module:Pet/Skins": [],
             "Module:Pet/Utils": [
@@ -3500,7 +3538,7 @@
                 "_getTier"
             ],
             "Module:Rarity/Aliases": [
-                "raritykey"
+                "[]"
             ],
             "Module:Stat": [
                 "_getstatdata"
@@ -3540,8 +3578,7 @@
                 "lazy"
             ],
             "Module:Pet/Data": [
-                "k",
-                "petName"
+                "[]"
             ],
             "Module:Pet/Utils": [
                 "getBaseMax",
@@ -3550,9 +3587,11 @@
             "Module:Rarity": [
                 "_orderedTiers"
             ],
-            "Module:Rarity/Aliases": [],
+            "Module:Rarity/Aliases": [
+                "[]"
+            ],
             "Module:Rarity/Data": [
-                "rarity"
+                "[]"
             ],
             "Module:Stat": [
                 "_stat"
@@ -3589,12 +3628,14 @@
                 "heldItemTooltip"
             ],
             "Module:Pet/Data": [
-                "pet_"
+                "[]"
             ],
             "Module:Rarity": [
                 "_getTier"
             ],
-            "Module:Rarity/Aliases": [],
+            "Module:Rarity/Aliases": [
+                "[]"
+            ],
             "Module:Stat": [
                 "_getstatdata"
             ],
@@ -3619,11 +3660,11 @@
     "Module:Potion": {
         "type": "code",
         "imports": {
-            "Module:Potion/Aliases": [],
+            "Module:Potion/Aliases": [
+                "[]"
+            ],
             "Module:Potion/Data": [
-                "effect",
-                "name",
-                "potionname"
+                "[]"
             ],
             "Module:String": [
                 "_error",
@@ -3654,9 +3695,11 @@
             "Module:Color": [
                 "_colorTemplates"
             ],
-            "Module:Potion/Aliases": [],
+            "Module:Potion/Aliases": [
+                "[]"
+            ],
             "Module:Potion/Data": [
-                "effect"
+                "[]"
             ],
             "Module:String": [
                 "_toArabic",
@@ -3679,9 +3722,11 @@
             "Module:Inventory slot": [
                 "slot"
             ],
-            "Module:Potion/Aliases": [],
+            "Module:Potion/Aliases": [
+                "[]"
+            ],
             "Module:Potion/Data": [
-                "name"
+                "[]"
             ],
             "Module:Potion/Display": [
                 "_potion"
@@ -3707,7 +3752,7 @@
                 "getArgs"
             ],
             "Module:Inventory slot/Aliases": [
-                "base"
+                "[]"
             ],
             "Module:Potion": [
                 "_potionRecipe"
@@ -3800,8 +3845,12 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:Rank/Aliases": [],
-            "Module:Rank/Data": [],
+            "Module:Rank/Aliases": [
+                "[]"
+            ],
+            "Module:Rank/Data": [
+                "[]"
+            ],
             "Module:String": [
                 "_error",
                 "match",
@@ -3838,10 +3887,10 @@
                 "on_main"
             ],
             "Module:Rarity/Aliases": [
-                "tierid"
+                "[]"
             ],
             "Module:Rarity/Data": [
-                "key"
+                "[]"
             ],
             "Module:Table": [
                 "concat",
@@ -3911,8 +3960,7 @@
                 "_link"
             ],
             "Module:Reforge/Data": [
-                "reforgeType",
-                "rt"
+                "[]"
             ],
             "Module:Stat": [
                 "_stat",
@@ -3995,6 +4043,10 @@
                 "isIp"
             ]
         }
+    },
+    "Module:Rift transferable": {
+        "type": "code",
+        "imports": {}
     },
     "Module:RightBox": {
         "type": "code",
@@ -4170,10 +4222,10 @@
                 "checkType"
             ],
             "Module:Skill/Aliases": [
-                "skill"
+                "[]"
             ],
             "Module:Skill/Data": [
-                "skill"
+                "[]"
             ],
             "Module:String": [
                 "_formatNum",
@@ -4225,10 +4277,10 @@
                 "getArgs"
             ],
             "Module:Staff/Data": [
-                "rank"
+                "[]"
             ],
             "Module:Staff/Members": [
-                "name"
+                "[]"
             ],
             "Module:String": [
                 "format",
@@ -4253,7 +4305,9 @@
                 "genLinks",
                 "userRole"
             ],
-            "Module:User/Aliases": [],
+            "Module:User/Aliases": [
+                "[]"
+            ],
             "Module:User/Data": [
                 "roles"
             ],
@@ -4285,11 +4339,10 @@
                 "call"
             ],
             "Module:Stat/Aliases": [
-                "s",
-                "stat"
+                "[]"
             ],
             "Module:Stat/Data": [
-                "s"
+                "[]"
             ],
             "Module:Table": [
                 "map"
@@ -4334,7 +4387,7 @@
                 "checkTypeLight"
             ],
             "Module:String/Lorem": [
-                "i"
+                "[]"
             ],
             "Module:Table": [
                 "concat",
@@ -4558,9 +4611,11 @@
             "Module:Arguments": [
                 "getArgs"
             ],
-            "Module:Enchantment/Aliases": [],
+            "Module:Enchantment/Aliases": [
+                "[]"
+            ],
             "Module:Enchantment/Data": [
-                "enchant"
+                "[]"
             ],
             "Module:Gemstone/Data": [
                 "slots"
@@ -4572,17 +4627,20 @@
             "Module:Loader": [
                 "lazy"
             ],
-            "Module:Potion/Aliases": [],
+            "Module:Potion/Aliases": [
+                "[]"
+            ],
             "Module:Potion/Data": [
-                "k",
-                "potion"
+                "[]"
             ],
             "Module:Rarity": [
                 "_getTier"
             ],
-            "Module:Rarity/Aliases": [],
+            "Module:Rarity/Aliases": [
+                "[]"
+            ],
             "Module:Rarity/Data": [
-                "rarity"
+                "[]"
             ],
             "Module:Stat": [
                 "_getstatdata",
@@ -4656,7 +4714,9 @@
                 "map",
                 "unpackRaw"
             ],
-            "Module:User/Aliases": [],
+            "Module:User/Aliases": [
+                "[]"
+            ],
             "Module:User/Data": [
                 "roles"
             ],
@@ -4693,6 +4753,7 @@
                 "concat"
             ],
             "Module:Userbox/Skins": [
+                "[]",
                 "modern"
             ]
         }
@@ -4783,9 +4844,11 @@
                 "map"
             ],
             "Module:Zone/Aliases": [
-                "zone"
+                "[]"
             ],
-            "Module:Zone/Data": []
+            "Module:Zone/Data": [
+                "[]"
+            ]
         }
     },
     "Module:Zone/Aliases": {

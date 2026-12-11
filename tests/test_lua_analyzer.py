@@ -109,5 +109,25 @@ foo.c() bar.b() foo.a()
         result = findImportUsages(source)
         self.assertListEqual(result, foobar_data_abc)
 
+    def test_bracket_access(self):
+        foobar_code_bracket = [
+            Import(name="Module:Bar", import_type="code", members=["[]"]),
+            Import(name="Module:Foo", import_type="code", members=["[]"]),
+        ]
+
+        source = """local foo, bar =
+    require('module:foo'), require('module:bar')
+foo[c]() bar[b]() foo[a]()
+"""
+        result = findImportUsages(source)
+        self.assertListEqual(result, foobar_code_bracket)
+
+        source = """local c, b, a =
+    require('module:foo')[c], require('module:bar')[b], require('module:foo')[a]
+"""
+        result = findImportUsages(source)
+        self.assertListEqual(result, foobar_code_bracket)
+
+
 if __name__ == '__main__':
     unittest.main()
